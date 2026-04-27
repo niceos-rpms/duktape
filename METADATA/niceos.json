@@ -1,0 +1,110 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:duktape:duktape:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "make"
+    ],
+    "Requires": [
+      "duktape = 2.7.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/duktape@2.7.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "14db5d6da42987a1e1b6443f48d21bcbe1de5e4daf49d458d40b06a95dddb2e0",
+  "metadata_format": 2,
+  "package_dir": "duktape",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/duktape.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "duktape-2.7.0.tar.xz",
+        "gost12": "65d8e6890cc126593831a812ffe195a90807135de4fb5256f0107e0dee6eb82e",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "duktape-2.7.0.tar.xz",
+        "remote_url": "http://duktape.org/duktape-2.7.0.tar.xz",
+        "sha256": "90f8d2fa8b5567c6899830ddef2c03f3c27960b11aca222fa17aa7ac613c2890",
+        "size": 1026524,
+        "token": "http://duktape.org/duktape-2.7.0.tar.xz",
+        "wanted": "duktape-2.7.0.tar.xz"
+      },
+      {
+        "dst_name": "duktape.pc.in",
+        "gost12": "1105b16448b13bf4963e228d969398c4c5e3ac89ef5541904b1ce33edc6a3855",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "duktape.pc.in",
+        "remote_url": null,
+        "sha256": "bf26fa6594b3e118b09dce86730b22748d6ac355f0c49f38a7e453a7b7a350aa",
+        "size": 235,
+        "token": "duktape.pc.in",
+        "wanted": "duktape.pc.in"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 2,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.7.0-1",
+    "gost12": "2a2cb52cdbcea13d8da8926c5d774f1eaae562112394f5b3767fc7c15ee59005",
+    "license": "MIT",
+    "name_tag": "duktape",
+    "preprocessed_sha256": "3f47644472b3cdbbc76ad57ed2d8a7447b253261a69a0408e93965b9b82ea9a9",
+    "release": "1",
+    "sha256": "6a241f880c59d9b9bff5571b645702fface654621cc5c21dcf629f8e111c09f4",
+    "summary": "An embeddable E5/E5.1 ECMAScript engine with a focus on portability and compact footprint",
+    "url": "http://duktape.org",
+    "version": "2.7.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "duktape.org"
+    ]
+  }
+}

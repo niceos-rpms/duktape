@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://duktape.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "duktape",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "duktape"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.7.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6a241f880c59d9b9bff5571b645702fface654621cc5c21dcf629f8e111c09f4"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "14db5d6da42987a1e1b6443f48d21bcbe1de5e4daf49d458d40b06a95dddb2e0"
+        }
+      ],
+      "purl": "pkg:rpm/duktape@2.7.0-1",
+      "type": "library",
+      "version": "2.7.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "90f8d2fa8b5567c6899830ddef2c03f3c27960b11aca222fa17aa7ac613c2890"
+        }
+      ],
+      "name": "duktape-2.7.0.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://duktape.org/duktape-2.7.0.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "duktape-2.7.0.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bf26fa6594b3e118b09dce86730b22748d6ac355f0c49f38a7e453a7b7a350aa"
+        }
+      ],
+      "name": "duktape.pc.in",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "duktape.pc.in"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "duktape.pc.in"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://duktape.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "duktape",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "duktape"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.7.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6a241f880c59d9b9bff5571b645702fface654621cc5c21dcf629f8e111c09f4"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "14db5d6da42987a1e1b6443f48d21bcbe1de5e4daf49d458d40b06a95dddb2e0"
+        }
+      ],
+      "purl": "pkg:rpm/duktape@2.7.0-1",
+      "type": "library",
+      "version": "2.7.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
